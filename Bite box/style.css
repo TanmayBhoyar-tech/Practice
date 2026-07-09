@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box
+}
+nav{
+    
+    padding:20px ;
+    background-color: rgb(145, 201, 218);
+    color: white;
+
+}
+nav div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    display: flex;
+    list-style: none;
+
+    
+}
+li a{ 
+    color: rgb(25, 23, 23);
+    padding: 20px;
+    text-decoration: none;
+    font-weight: 700 ;
+}
+nav a:hover{
+    color:red;
+    background-color: black;
+}
+nav li:last-child a{
+     background-color: rgb(236, 124, 124);
+     padding: 6px 12px;
+     border-radius: 5px;
+}
+nav li:last-child a:hover{
+    background-color: red;
+    color:black
+}
+nav a.active{
+    color:black;
+    font-weight:bold;
+    border-bottom: 2px solid rgb(215, 14, 14);
+}

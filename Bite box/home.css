@@ -1,0 +1,77 @@
+/*#container{
+    height: 300px;
+    width: 300px; 
+    border: 2px solid black;
+    padding: 20px;
+    text-align: center;
+
+}
+img{
+    height: 70px;
+    width: 70px;
+    border-radius: 20%;
+    border: 2px solid black;
+}
+ 
+.new{
+    height: 50px;
+    width: 50px;
+    color: white;
+    background-color: black;
+    border-bottom-left-radius: 10%;
+    font-size: 20px;
+    font-weight: bolder;
+    position: absolute;
+    top: 2px;
+    right: 80%;
+
+}
+body{
+    background-color:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGb37CjvMJrYO1lXDjU2t3zSFAwK3AO1yYhA7yKfxl0g&s=10)
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+
+}*/
+/* .display_container{
+    /* height: 500px; */
+    /*border: 2px solid black;*/
+    /* display: grid;
+    grid-template-columns: auto auto auto    ;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: black;
+
+    */
+/* }
+.box{
+    height: 100px;
+    width: 100px;
+    display:block;
+    border: 1px solid black;
+    position: relative;
+    background-color: pink;
+    border-radius: 20%;
+}
+ */ 
+ .flex_container{
+    display: flex;
+    /* justify-content: center;
+    align-items: center;
+    gap: 20px; */
+    flex-wrap: wrap;
+    margin-top: 20px;
+    
+ }
+ .box{
+    margin: 10px;
+    height: 100px;
+    width: 100px;
+    display:block;
+    border: 1px solid black;
+    position: relative;
+    background-color: pink;
+    border-radius: 20%;
+ }
+ 
